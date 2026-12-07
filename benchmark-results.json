@@ -1,0 +1,24 @@
+{
+  "note": "本机内置 APFS；临时复制的相同样本，存在文件缓存；不代表真实混合照片或 NAS 性能。",
+  "results": [
+    {
+      "format": "synthetic JPEG 1024x768",
+      "count": 3000,
+      "bytes_per_file": 923335,
+      "original_seconds": 10.111,
+      "parallel_8_seconds": 3.445,
+      "speedup": 2.93,
+      "sample_metadata_and_image_hash_verified": true
+    },
+    {
+      "format": "Sony ARW disposable copies",
+      "count": 32,
+      "bytes_per_file": 79903010,
+      "original_seconds": 3.345,
+      "parallel_8_seconds": 2.978,
+      "speedup": 1.12,
+      "sample_metadata_and_image_hash_verified": true
+    }
+  ],
+  "raw_source_untouched": true
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-15",
+  "machine": "Apple M3 Max, 16 CPU cores, 64 GiB RAM, built-in APFS SSD",
+  "exiftool": "13.55",
+  "note": "临时 APFS 克隆样本、重复图像、两点 GPX、包含文件缓存；计入命令启动、扫描和写入。不能代表真实混合照片、复杂轨迹、移动硬盘或 NAS。所有测试只写临时文件。",
+  "results": [
+    {
+      "format": "JPEG 1024x768",
+      "count": 3000,
+      "bytes_per_file": 922978,
+      "trials": [
+        {
+          "jobs": "original",
+          "seconds": 16.0885,
+          "photos_per_second": 186.5
+        },
+        {
+          "jobs": 4,
+          "seconds": 6.223,
+          "photos_per_second": 482.1
+        },
+        {
+          "jobs": 8,
+          "seconds": 4.7832,
+          "photos_per_second": 627.2
+        },
+        {
+          "jobs": 12,
+          "seconds": 3.7856,
+          "photos_per_second": 792.5
+        },
+        {
+          "jobs": 16,
+          "seconds": 3.6516,
+          "photos_per_second": 821.6
+        }
+      ],
+      "sample_verified": true
+    },
+    {
+      "format": "Sony ARW",
+      "count": 64,
+      "bytes_per_file": 79903010,
+      "trials": [
+        {
+          "jobs": "original",
+          "seconds": 10.2182,
+          "photos_per_second": 6.3
+        },
+        {
+          "jobs": 16,
+          "seconds": 5.3253,
+          "photos_per_second": 12.0
+        },
+        {
+          "jobs": 12,
+          "seconds": 4.5911,
+          "photos_per_second": 13.9
+        },
+        {
+          "jobs": 8,
+          "seconds": 4.2937,
+          "photos_per_second": 14.9
+        },
+        {
+          "jobs": 4,
+          "seconds": 4.4323,
+          "photos_per_second": 14.4
+        }
+      ],
+      "sample_verified": true
+    }
+  ],
+  "raw_source_untouched": true
+}
